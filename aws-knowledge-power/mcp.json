@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "aws-knowledge-mcp-server": {
+      "url": "https://knowledge-mcp.global.api.aws",
+      "type": "http",
+      "disabled": false,
+      "autoApprove": [
+        "search_documentation",
+        "read_documentation",
+        "list_regions",
+        "get_regional_availability",
+        "retrieve_skill"
+      ]
+    }
+  }
+}
